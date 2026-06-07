@@ -1,0 +1,9 @@
+{
+    "comfy_url": "http://127.0.0.1:8188",
+    "workflow_path": "workflows/flux_klein_workflow.json",
+    "output_folder": "outputs",
+    "batch_size": 1,
+    "positive_prompt_node_id": "",
+    "reference_image_node_id": "",
+    "save_image_node_id": ""
+}

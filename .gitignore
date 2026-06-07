@@ -1,0 +1,39 @@
+# === Virtual Environment ===
+.venv/
+venv/
+env/
+
+# === Python Cache ===
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+
+# === User Data (profiles, generated images, logs) ===
+profiles/
+outputs/
+logs/
+
+# === ComfyUI Workflow Files (add your own, don't commit real workflows) ===
+workflows/*.json
+
+# === Config (keep config.json if safe defaults only; ignore if it has real paths/secrets) ===
+# config.json  ← uncomment this line if your config contains private data
+
+# === OS Files ===
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# === Editor / IDE ===
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# === Misc ===
+*.egg-info/
+dist/
+build/
+.pytest_cache/
